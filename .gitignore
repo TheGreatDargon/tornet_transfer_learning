@@ -1,3 +1,4 @@
+
 __pycache__/
 .ipynb_checkpoints/
 *.ipynb
@@ -7,3 +8,5 @@ experiments/
 lightning_logs/
 tornado_baseline*
 tornet_baseline*
+notebooks/feats/*
+*.npz
