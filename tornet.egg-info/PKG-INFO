@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: tornet
+Version: 1.0
+Summary: Tools for working with TorNet dataset in python
+Home-page: https://github.com/mit-ll/tornet
+Author: MIT Lincoln Laboratory, Group 43
+Author-email: mark.veillette@ll.mit.edu
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: summary
